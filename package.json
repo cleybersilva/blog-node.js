@@ -1,0 +1,20 @@
+{
+  "name": "getting-started-node",
+  "version": "1.0.0",
+  "description": "Projeto de introdução ao desenvolvimento com Node.js.",
+  "private": true,
+  "main": "src/express.js",
+  "scripts": {
+    "start": "node src/express.js"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "getting-started"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
